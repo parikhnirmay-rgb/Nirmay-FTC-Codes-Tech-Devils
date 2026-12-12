@@ -16,6 +16,7 @@ public class AllThings extends LinearOpMode {
     private DcMotor leftFront, leftRear, rightFront, rightRear;
     private GoBildaPinpointDriver pinpoint;
 
+
     // Calibrated straight motor powers
     private static final double LF = -0.2;
     private static final double LR = 0.2;

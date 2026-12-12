@@ -31,12 +31,12 @@ public class Autonomous2Sec extends LinearOpMode {
         if (isStopRequested()) return;
 
         // Drive forward at 20% power
-        leftFront.setPower(0.16);
-        leftRear.setPower(0.15);
-        rightFront.setPower(0.26);
-        rightRear.setPower(0.27);
+        leftFront.setPower(0.54);
+        leftRear.setPower(0.54);
+        rightFront.setPower(0.54);
+        rightRear.setPower(0.54);
 
-        sleep(5000); // Drive for 2 seconds
+        sleep(3483); // Drive for 2 seconds
 
         // Stop
         leftFront.setPower(0);
